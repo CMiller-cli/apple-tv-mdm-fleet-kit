@@ -4,6 +4,8 @@ Production-ready Apple MDM Managed App Configuration templates, macOS `.mobileco
 
 Built for **[Far Fruit Business](https://farfruit.net/business)** (`com.cmillerit.farfruit.business`) — a paid up-front Universal Volume Purchase (ABM / ASM) Apple TV remote for Mac, iPhone, and iPad with zero subscriptions, zero cloud telemetry, Direct-IP VLAN routing, and fail-closed RBAC.
 
+> **Need a 1-page handout for Purchasing, Legal, or your CFO?** Download the **[Institutional Procurement & Security Brief (PDF)](far-fruit-business-procurement-brief.pdf)** (also hosted at `https://farfruit.net/far-fruit-business-procurement-brief.pdf`).
+>
 > **Prefer a visual builder?** Use the 100% client-side **[Fleet & MDM Configurator](https://farfruit.net/business/configure)** in your browser to build multi-team allowlists and download ready-to-upload `.plist`, `.mobileconfig`, DDM JSON, or full-fleet ZIP kits with zero server upload.
 
 ---
