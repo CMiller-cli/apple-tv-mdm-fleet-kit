@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>farFruitOrganizationID</key>
+  <string>org-harbor-dental</string>
+  <key>farFruitOrganizationName</key>
+  <string>Harbor Dental Group</string>
+  <key>farFruitMemberID</key>
+  <string>front-desk-waiting-room</string>
+  <key>farFruitMemberName</key>
+  <string>Front Desk Waiting Room</string>
+  <key>farFruitRole</key>
+  <string>operator</string>
+  <key>farFruitAccessScope</key>
+  <string>selected</string>
+  <key>farFruitAllowedTVIDs</key>
+  <array>
+    <string>manual:10.30.15.10:49153</string>
+    <string>manual:10.30.15.11:49153</string>
+  </array>
+  <key>farFruitPolicyRevision</key>
+  <integer>1</integer>
+</dict>
+</plist>

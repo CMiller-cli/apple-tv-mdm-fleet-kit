@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>farFruitOrganizationID</key>
+  <string>org-westlake-usd</string>
+  <key>farFruitOrganizationName</key>
+  <string>Westlake Unified School District</string>
+  <key>farFruitMemberID</key>
+  <string>room-204-teacher</string>
+  <key>farFruitMemberName</key>
+  <string>Room 204 Teacher</string>
+  <key>farFruitRole</key>
+  <string>operator</string>
+  <key>farFruitAccessScope</key>
+  <string>selected</string>
+  <key>farFruitAllowedTVIDs</key>
+  <array>
+    <string>manual:10.40.20.204:49153</string>
+  </array>
+  <key>farFruitPolicyRevision</key>
+  <integer>1</integer>
+</dict>
+</plist>

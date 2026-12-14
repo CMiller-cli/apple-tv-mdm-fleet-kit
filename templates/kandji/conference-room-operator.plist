@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>farFruitOrganizationID</key>
+  <string>org-meridian-hq</string>
+  <key>farFruitOrganizationName</key>
+  <string>Meridian HQ</string>
+  <key>farFruitMemberID</key>
+  <string>floor-4-conference-rooms</string>
+  <key>farFruitMemberName</key>
+  <string>Floor 4 Conference Rooms</string>
+  <key>farFruitRole</key>
+  <string>operator</string>
+  <key>farFruitAccessScope</key>
+  <string>selected</string>
+  <key>farFruitAllowedTVIDs</key>
+  <array>
+    <string>manual:10.20.40.11:49153</string>
+    <string>manual:10.20.40.12:49153</string>
+  </array>
+  <key>farFruitPolicyRevision</key>
+  <integer>1</integer>
+</dict>
+</plist>

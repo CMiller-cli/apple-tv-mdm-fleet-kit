@@ -1,0 +1,24 @@
+{
+  "Type": "com.apple.configuration.app.managed",
+  "Identifier": "com.cmillerit.farfruit.business.ddm.room-204",
+  "ServerToken": "rev-1",
+  "Payload": {
+    "AppStoreID": "6847278274",
+    "BundleIdentifier": "com.cmillerit.farfruit.business",
+    "InstallBehavior": {
+      "Install": "Required"
+    },
+    "Attributes": {
+      "farFruitOrganizationID": "org-westlake-usd",
+      "farFruitOrganizationName": "Westlake Unified School District",
+      "farFruitMemberID": "room-204-teacher",
+      "farFruitMemberName": "Room 204 Teacher",
+      "farFruitRole": "operator",
+      "farFruitAccessScope": "selected",
+      "farFruitAllowedTVIDs": [
+        "manual:10.40.20.204:49153"
+      ],
+      "farFruitPolicyRevision": 1
+    }
+  }
+}

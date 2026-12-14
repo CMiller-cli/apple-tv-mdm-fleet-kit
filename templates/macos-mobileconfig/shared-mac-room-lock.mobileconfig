@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadDisplayName</key>
+      <string>Far Fruit Business Managed Preferences</string>
+      <key>PayloadIdentifier</key>
+      <string>com.cmillerit.farfruit.business.preferences.shared-room</string>
+      <key>PayloadType</key>
+      <string>com.cmillerit.farfruit.business</string>
+      <key>PayloadUUID</key>
+      <string>91C3B2A8-5D41-4F32-A0B7-88E1C9E2A101</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>farFruitOrganizationID</key>
+      <string>org-meridian-hq</string>
+      <key>farFruitOrganizationName</key>
+      <string>Meridian HQ</string>
+      <key>farFruitMemberID</key>
+      <string>boardroom-mac-mini</string>
+      <key>farFruitMemberName</key>
+      <string>Boardroom Shared Mac</string>
+      <key>farFruitRole</key>
+      <string>operator</string>
+      <key>farFruitAccessScope</key>
+      <string>selected</string>
+      <key>farFruitAllowedTVIDs</key>
+      <array>
+        <string>manual:10.20.40.10:49153</string>
+      </array>
+      <key>farFruitPolicyRevision</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Locks a shared macOS controller running Far Fruit Business to assigned room Apple TVs (works via MDM or local Profile install).</string>
+  <key>PayloadDisplayName</key>
+  <string>Far Fruit Business — Shared Mac Room Lock</string>
+  <key>PayloadIdentifier</key>
+  <string>com.cmillerit.farfruit.business.profile.shared-room</string>
+  <key>PayloadScope</key>
+  <string>System</string>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>2D6E7B44-89A1-41F0-8F29-7F4B5E6A2002</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>

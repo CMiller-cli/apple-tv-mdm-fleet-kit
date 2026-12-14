@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>farFruitOrganizationID</key>
+  <string>org-oakridge-academy</string>
+  <key>farFruitOrganizationName</key>
+  <string>Oakridge Academy</string>
+  <key>farFruitMemberID</key>
+  <string>science-wing-faculty</string>
+  <key>farFruitMemberName</key>
+  <string>Science Wing Faculty</string>
+  <key>farFruitRole</key>
+  <string>operator</string>
+  <key>farFruitAccessScope</key>
+  <string>selected</string>
+  <key>farFruitAllowedTVIDs</key>
+  <array>
+    <string>manual:10.50.10.101:49153</string>
+    <string>manual:10.50.10.102:49153</string>
+    <string>manual:10.50.10.103:49153</string>
+  </array>
+  <key>farFruitPolicyRevision</key>
+  <integer>1</integer>
+</dict>
+</plist>
