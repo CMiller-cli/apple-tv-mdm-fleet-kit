@@ -30,7 +30,13 @@ Built for **[Far Fruit Business](https://farfruit.net/business)** (`com.cmilleri
 | [`templates/macos-mobileconfig/shared-mac-room-lock.mobileconfig`](templates/macos-mobileconfig/shared-mac-room-lock.mobileconfig) | macOS 14+ (MDM or unmanaged shared Mac) | Enforce `com.cmillerit.farfruit.business` managed preferences on Mac |
 | [`templates/ddm-ios18/managed-app-config.json`](templates/ddm-ios18/managed-app-config.json) | iOS / iPadOS 18.4+ Declarative `ManagedApp` | Next-gen DDM payload for declarative MDM workflows |
 | [`firewall/cross-vlan-rules.md`](firewall/cross-vlan-rules.md) | UniFi, pfSense, OPNsense, Tailscale, WireGuard | Minimal TCP port allowlist rules for routed Apple TV control |
-| [`scripts/validate-mdm-plist.py`](scripts/validate-mdm-plist.py) | Local / CI validation (Python 3 stdlib) | Catch policy typos before fail-closed enforcement locks out devices |
+| [`scripts/validate-mdm-plist.py`](scripts/validate-mdm-plist.py) | Local / CI validation (Python 3 stdlib) | Catch Far Fruit Business policy typos before fail-closed enforcement locks out devices |
+| [`signage/simplemdm-appconfig.plist`](signage/simplemdm-appconfig.plist) | SimpleMDM (tvOS `com.cmillerit.SimpleBoard`) | Per-device AppConfig template for [SignCloudNine](https://signcloudnine.com/mdm-setup) Apple TV signage |
+| [`signage/jamf-appconfig.plist`](signage/jamf-appconfig.plist) | Jamf Pro / Jamf School (tvOS) | Managed App Configuration template for SignCloudNine signage fleets |
+| [`signage/post-enrollment-locked.plist`](signage/post-enrollment-locked.plist) | SimpleMDM / Jamf (Post-`Playing` lock state) | Removes claimed `quickBoardPairingCode` prior to enabling Single App Mode |
+| [`signage/deployment-runbook.md`](signage/deployment-runbook.md) | Apple TV Signage MDM Operations | Two-group `Install -> Configure -> Verify -> Lock` runbook for SignCloudNine |
+| [`scripts/validate-signcloudnine-plist.py`](scripts/validate-signcloudnine-plist.py) | Local / CI validation (Python 3 stdlib) | Validates SignCloudNine AppConfig keys and blocks committed live 6-digit pairing codes |
+| [`benchmarks/offline-playback-protocol.md`](benchmarks/offline-playback-protocol.md) | Physical Apple TV Reliability Lab | Reproducible 6-experiment offline playback & zone-lock benchmark + [`results-template.csv`](benchmarks/results-template.csv) |
 
 ---
 
@@ -59,7 +65,22 @@ Built for **[Far Fruit Business](https://farfruit.net/business)** (`com.cmilleri
 ```bash
 python3 scripts/validate-mdm-plist.py templates/jamf-pro/classroom-operator.plist
 python3 scripts/validate-mdm-plist.py templates/
+python3 scripts/validate-signcloudnine-plist.py signage/
 ```
+
+---
+
+## Commercial Apple TV Digital Signage (`SignCloudNine`)
+
+Running dedicated Apple TV lobby screens, school hallway displays, or restaurant menu boards alongside your managed Apple TV fleet?
+
+- **[SignCloudNine](https://signcloudnine.com/)** (`com.cmillerit.SimpleBoard` · **[Apple TV App Store `id6447579801`](https://apps.apple.com/us/app/signcloudnine-signage/id6447579801)**): Native tvOS signage at **$50/screen/year** flat (first eligible screen includes 30 days on connection, no card required) with locked multi-zone geometry, recurring schedules, offline cached playback, and documented MDM Single App Lock.
+- **Pricing Comparison & TCO Estimator:** https://signcloudnine.com/compare
+- **Full Specifications & Limitations:** https://signcloudnine.com/specifications
+- **Reproducible Offline Playback Test Protocol:** https://signcloudnine.com/apple-tv-offline-playback-test
+- **MDM Runbook:** https://signcloudnine.com/mdm-setup
+
+*Two complementary tools, each independent:* **SignCloudNine** runs the commercial signage displays; **Far Fruit** lets authorized operators control reachable Apple TVs across local Wi-Fi, Tailscale, WireGuard, or segmented VLANs.
 
 ---
 

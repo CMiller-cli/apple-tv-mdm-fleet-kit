@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>quickBoardServer</key>
+    <string>https://signcloudnine.com</string>
+    <key>quickBoardDeviceId</key>
+    <string>{{scn_device_id}}</string>
+    <key>quickBoardDeviceName</key>
+    <string>{{scn_device_name}}</string>
+</dict>
+</plist>

@@ -1,0 +1,7 @@
+run_date,tester_handle,apple_tv_model,tvos_version,app_version,network_type,mdm_single_app_lock,experiment_id,asset_size_mb,disconnect_duration_sec,convergence_sec,visible_black_frames,layout_geometry_delta,result,notes
+2026-12-15,example_pending,Apple TV 4K (3rd gen),pending,pending,ethernet,false,01_disconnect_cached,pending,900,n/a,pending,0,pending,Replace with physical external-camera observation
+2026-12-15,example_pending,Apple TV 4K (3rd gen),pending,pending,ethernet,false,02_interrupt_mid_update,pending,180,pending,pending,0,pending,Replace with physical external-camera observation
+2026-12-15,example_pending,Apple TV 4K (3rd gen),pending,pending,ethernet,false,03_offline_schedule_shift,pending,600,n/a,pending,0,pending,Replace with physical external-camera observation
+2026-12-15,example_pending,Apple TV 4K (3rd gen),pending,pending,ethernet,true,04_offline_cold_reboot,pending,300,pending,pending,0,pending,Replace with physical external-camera observation
+2026-12-15,example_pending,Apple TV 4K (3rd gen),pending,pending,ethernet,false,05_reconnect_convergence,pending,0,pending,pending,0,pending,Replace with physical external-camera observation
+2026-12-15,example_pending,Apple TV 4K (3rd gen),pending,pending,ethernet,false,06_ten_zone_replacements,pending,0,n/a,0,pending,pending,Replace with exported pre/post geometry diff
