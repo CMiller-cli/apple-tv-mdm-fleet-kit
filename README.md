@@ -2,7 +2,7 @@
 
 Production-ready Apple MDM Managed App Configuration templates, macOS `.mobileconfig` profiles, iOS 18.4+ Declarative Device Management (`ManagedApp`) JSON payloads, cross-VLAN firewall rules, and a CI policy validator for deploying **Apple TV remote fleets** across K–12 schools, universities, corporate conference rooms, medical/dental clinics, hotels, and commercial AV installations.
 
-Built for **[Far Fruit Business](https://farfruit.net/business)** (`com.cmillerit.farfruit.business`) — a paid up-front Universal Volume Purchase (ABM / ASM) Apple TV remote for Mac, iPhone, and iPad with zero subscriptions, zero cloud telemetry, Direct-IP VLAN routing, and fail-closed RBAC.
+Built for **[Far Fruit Business](https://farfruit.net/business)** (`com.cmillerit.farfruit.business` · **[App Store / ABM / ASM `id6847278274`](https://apps.apple.com/us/app/far-fruit-business/id6847278274)**) — a paid up-front Universal Volume Purchase (ABM / ASM) Apple TV remote for Mac, iPhone, and iPad with zero subscriptions, zero cloud telemetry, Direct-IP VLAN routing, and fail-closed RBAC.
 
 > **Need a 1-page handout for Purchasing, Legal, or your CFO?** Download the **[Institutional Procurement & Security Brief (PDF)](far-fruit-business-procurement-brief.pdf)** (also hosted at `https://farfruit.net/far-fruit-business-procurement-brief.pdf`).
 >
